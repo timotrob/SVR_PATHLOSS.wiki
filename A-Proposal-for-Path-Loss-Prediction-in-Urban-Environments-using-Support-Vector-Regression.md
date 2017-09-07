@@ -35,12 +35,12 @@ The files are linked by the field BTS_ID.  Below are the fields description:
 
 **Citations**
 *MLA*
-Timoteo, Robson DA, Daniel C. Cunha, and George DC Cavalcanti. "A proposal for path loss prediction in urban environments using support vector regression." (2014).
+`Timoteo, Robson DA, Daniel C. Cunha, and George DC Cavalcanti. "A proposal for path loss prediction in urban environments using support vector regression." (2014).`
 
 **BibTeX**
-@article{timoteo2014proposal,
-  title={A proposal for path loss prediction in urban environments using support vector regression},
-  author={Timoteo, Robson DA and Cunha, Daniel C and Cavalcanti, George DC},
-  year={2014},
-  publisher={Citeseer}
-}
+`@article{timoteo2014proposal,`
+  `title={A proposal for path loss prediction in urban environments using support vector regression},`
+  `author={Timoteo, Robson DA and Cunha, Daniel C and Cavalcanti, George DC},`
+  `year={2014},`
+  `publisher={Citeseer}`
+`}`
