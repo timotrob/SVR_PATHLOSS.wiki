@@ -1,6 +1,6 @@
 **A Proposal for Path Loss Prediction in Urban Environments using Support Vector Regression**
 
-In this repository, you can find the database used in the paper: 
+In this repository you can find the database used in the paper: 
 [A Proposal for Path Loss Prediction in Urban Environments using Support Vector Regression](https://www.thinkmind.org/download.php?articleid=aict_2014_5_30_10099)
 
 The database is relative to measurements performed on four Base Station (GSM network).
